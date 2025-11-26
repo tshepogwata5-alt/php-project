@@ -1,0 +1,45 @@
+{
+    "order_no": 668860,
+    "name": "Tsepo",
+    "email": "Tshepogwata5@gmail.com",
+    "address": "2900",
+    "payment": "online",
+    "cart": [
+        {
+            "name": "A Taste of Luxury Oversized T-shirt",
+            "size": "S",
+            "color": "Red",
+            "price": "399.99",
+            "quantity": 2
+        },
+        {
+            "name": "El Classico Oversized T-shirt",
+            "size": "S",
+            "color": "White",
+            "price": "349.99",
+            "quantity": 1
+        },
+        {
+            "name": "Hustler's Pride Oversized T-shirt",
+            "size": "S",
+            "color": "Black",
+            "price": "449.99",
+            "quantity": 1
+        },
+        {
+            "name": "Hustler's Club Oversized T-shirt",
+            "size": "S",
+            "color": "Black",
+            "price": "449.99",
+            "quantity": 1
+        },
+        {
+            "name": "Casino Royale Oversized T-shirt",
+            "size": "XL",
+            "color": "Black",
+            "price": "399.99",
+            "quantity": 1
+        }
+    ],
+    "total": 2449.9399999999996
+}
